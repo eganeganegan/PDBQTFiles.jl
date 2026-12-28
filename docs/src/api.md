@@ -1,5 +1,5 @@
 ```@meta
-CurrentModule = Pdbqt
+CurrentModule = PDBQTFiles
 ```
 
 # API reference

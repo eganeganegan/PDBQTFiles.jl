@@ -18,3 +18,5 @@ jobs:
       - uses: JuliaRegistries/TagBot@682b46547e8bf5a1052e35b8ef8b457cb1449339 # v1.26.2
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          # A tag pushed with GITHUB_TOKEN won't trigger the docs workflow.
+          ssh: ${{ secrets.DOCUMENTER_KEY }}

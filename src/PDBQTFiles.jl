@@ -1,4 +1,4 @@
-module Pdbqt
+module PDBQTFiles
 
 using InlineStrings: String7
 using Printf: @printf

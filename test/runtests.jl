@@ -1,4 +1,4 @@
-using Pdbqt
+using PDBQTFiles
 using Tables
 using Test
 
@@ -31,7 +31,7 @@ const LIGAND = join([
 
 const POSES = read(joinpath(@__DIR__, "fixtures", "poses.pdbqt"), String)
 
-@testset "Pdbqt" begin
+@testset "PDBQTFiles" begin
     @testset "Rigid receptor and atom fields" begin
         file = parse_pdbqt(RIGID)
         model = only(file.models)
